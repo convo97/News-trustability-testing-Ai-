@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+langchain
+langchain-huggingface
+langchain-chroma
+langchain-ollama
+chromadb
+sentence-transformers
+ollama
+requests
+beautifulsoup4
+tavily-python
+python-dotenv
